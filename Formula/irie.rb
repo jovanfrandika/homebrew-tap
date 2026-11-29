@@ -5,23 +5,23 @@ class Irie < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.2.0/irie-v0.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "e8316fb9d7cfec385815e38483d452319fb53a36b93d1a5a7d619cc66588d4d0"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.0/irie-v0.3.0-aarch64-apple-darwin.tar.gz"
+      sha256 "909782a243c643fa850dbe5a8ca4b1b078c076680d3d93e3570718daa4c4f396"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.2.0/irie-v0.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e82f815976fcd8af3a83d7ca41cc8bdfa8492bd91bbec4acefab4cfccd896391"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.0/irie-v0.3.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4f937f797ba9fbd5a0c63628a9c257ad7082c9fe7ee7737ed51ebb917f4dd67b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.2.0/irie-v0.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "756c245fd34e078d3fce50effd82202f26ab2384cc4372dc9f0e6eb8ee009ecd"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.0/irie-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "953aef589aa38a77eefebad08613149def9e1e676e93e06970e1ffb592c08d25"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.2.0/irie-v0.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "44ea0dbe8294fef4dee900e0c11572a0c75ae2ec167804bda00fa9ad3f596d6a"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.0/irie-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "2d5bd520c62b2e5c10902729632fc57c936d3e02e347ccebe881260ec9128ac3"
     end
   end
 

@@ -5,23 +5,23 @@ class Lugh < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.4.0/lugh-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "70b3a99054195aeffc21be2604cbcf0db57d94d22c3a2061419485c4be11f795"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.5.0/lugh-v0.5.0-aarch64-apple-darwin.tar.gz"
+      sha256 "756fd0f36c1b9132757c99a96778d13d9cad67d0068c3bdf8d4f305badd8bdd8"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.4.0/lugh-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "68f58aa7af887e0a014c2c473dbfdd504a3bc074fcebb8ea9d3fc03bae24d99d"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.5.0/lugh-v0.5.0-x86_64-apple-darwin.tar.gz"
+      sha256 "d2c4128e107014d2f82f6ceaa904e6e46790d0b912f96f67dd97de82784de501"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.4.0/lugh-v0.4.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "4a52fdf8ecf0804efa7f5180f9e5e39a55051f0b57c355eb61a2d8b2503f8116"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.5.0/lugh-v0.5.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "07c5e1031f108696cbea83b48eb0452dd3a58f28ed021604f2872b21e9ee19d9"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.4.0/lugh-v0.4.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b1f990d19c3638dc23529b0a9305b5765202aca028134854c5f573b1400641bf"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.5.0/lugh-v0.5.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1a8f1f7988c2a257e7b6d6049db894abd78ab226b0af66e1b1cd0721654a0a00"
     end
   end
 

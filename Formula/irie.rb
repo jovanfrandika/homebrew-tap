@@ -7,12 +7,12 @@ class Irie < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.4.0/irie-v0.4.0-aarch64-apple-darwin.tar.gz"
-      sha256 "025aab8051046a44cd3ce5b6f7417b3077fcfce1e33032762bdab736d4c25ff7"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.4.1/irie-v0.4.1-aarch64-apple-darwin.tar.gz"
+      sha256 "27ab47501e503539a24c20dadd67a4c8a8f6c48049ffe5a486c6b64535ef87f0"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.4.0/irie-v0.4.0-x86_64-apple-darwin.tar.gz"
-      sha256 "97c5f2c591b0c74d99999e8b69a38c5fd388eb9d794244d10e42602fc951d565"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.4.1/irie-v0.4.1-x86_64-apple-darwin.tar.gz"
+      sha256 "48eb9456a7fd688226d32166e04606b683db9d88459dd4917af4848e7b4a8ede"
     end
   end
 

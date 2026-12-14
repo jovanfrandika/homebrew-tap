@@ -1,27 +1,18 @@
 class Irie < Formula
-  desc "Spotify client for the terminal: play, visualize, browse, queue and Jam"
+  desc "Spotify client for the terminal: play, visualize, browse, queue and lyrics"
   homepage "https://github.com/jovanfrandika/irie"
   license "MIT"
 
+  depends_on :macos
+
   on_macos do
     on_arm do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.6/irie-v0.3.6-aarch64-apple-darwin.tar.gz"
-      sha256 "d214082a35042d6a45a17d29629c6fa17fbf71f64607b4984bc89ca252ad31cd"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.4.0/irie-v0.4.0-aarch64-apple-darwin.tar.gz"
+      sha256 "025aab8051046a44cd3ce5b6f7417b3077fcfce1e33032762bdab736d4c25ff7"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.6/irie-v0.3.6-x86_64-apple-darwin.tar.gz"
-      sha256 "a0f849d8aa2a687a13d25566853ffe91e473042970853aae50d811ee07d7242b"
-    end
-  end
-
-  on_linux do
-    on_arm do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.6/irie-v0.3.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b61beef560ddda8b8a4e1d5c7210ef1cd19894ef2a06a4fac45e42daa4f3b1f6"
-    end
-    on_intel do
-      url "https://github.com/jovanfrandika/irie/releases/download/v0.3.6/irie-v0.3.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2181207530ccbceee9a45b6f813ab2329079ecfb40ea827dacca96806084aa54"
+      url "https://github.com/jovanfrandika/irie/releases/download/v0.4.0/irie-v0.4.0-x86_64-apple-darwin.tar.gz"
+      sha256 "97c5f2c591b0c74d99999e8b69a38c5fd388eb9d794244d10e42602fc951d565"
     end
   end
 

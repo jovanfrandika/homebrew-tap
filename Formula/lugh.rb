@@ -5,34 +5,36 @@ class Lugh < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.6.2/lugh-v0.6.2-aarch64-apple-darwin.tar.gz"
-      sha256 "2902eeffd6cc20205ead7745563214d14d5d66a1d2f8d3bd73d7fb2cd5d4b7de"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.7.0/lugh-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d8d22c7273602d5a2c7b3cb97235887dee34f05963803fd93d4dd57ddfd96139"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.6.2/lugh-v0.6.2-x86_64-apple-darwin.tar.gz"
-      sha256 "cc8ba513ea33ad9592e209bd7e63791042762f13c7bddcbae4c1d724df75854d"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.7.0/lugh-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "5d333e36accd2d388a50ad2aaeb2048dd389a26691cd63ee5b0919d37a1a9952"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.6.2/lugh-v0.6.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "df7866163121be566ba67f5817942fc33db35676b0279412a1fffcd5cee2a731"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.7.0/lugh-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "50b994397ff294819392e3a7d358bedb75ea18011c9a2daa00239291d65359bd"
     end
     on_intel do
-      url "https://github.com/jovanfrandika/lugh/releases/download/v0.6.2/lugh-v0.6.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "71e34965b3a36664a03d308d1ef30a490f06d78efc836a1895550e8ddd1095b4"
+      url "https://github.com/jovanfrandika/lugh/releases/download/v0.7.0/lugh-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5c8e2c7f47504dd867a23920c0e6ff443273363ffe921c7934ba90f2cdbb27b4"
     end
   end
 
   def install
     bin.install "lugh"
+    generate_completions_from_executable(bin/"lugh", shell_parameter_format: :clap)
   end
 
   def caveats
     <<~EOS
-      Job search works right away. For everything else, sign in a profile:
-        lugh profile add <name>
+      Job search works right away. For everything else, sign in a profile.
+      On macOS, read it from your browser (it then refreshes itself):
+        lugh profile add <name> --browser brave
     EOS
   end
 
